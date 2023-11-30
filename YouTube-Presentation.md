@@ -1,3 +1,4 @@
-Link to the YouTube presentation below:
+YouTube Link
+---
 
 [YouTube Presentation Link](https://youtu.be/PXIspnlOuzk)

@@ -6,4 +6,4 @@ Click on the following links to get started:
 * [Cultural Policy](https://github.com/zaydgta/Somnium/wiki/Cultural-Policy)
 * [Ethics Policy](https://github.com/zaydgta/Somnium/wiki/Ethics-Policy)
 * [Experimentations](https://github.com/zaydgta/Somnium/wiki/Experimentations)
-* [YouTube Presentation](https://github.com/zaydgta/Somnium/wiki/YouTube-Presentation)s)
+* [YouTube Presentation](https://github.com/zaydgta/Somnium/wiki/YouTube-Presentation)

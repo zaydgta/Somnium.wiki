@@ -15,7 +15,7 @@ There are 3 people we would to add to the board due to their varied expertise. T
 > Taeha Types is a content creator on YouTube. His channel is about custom mechanical keyboards. He is a very well-known creator in the custom keyboard community and has made keyboards for many other creators and professional gamers such as Tfue. Tfue is one of the most well-known professional gamers and his keyboard is fully custom-made by Taeha Types. We think Taeha Types would be a great fit for our board because he has a lot of experience in product making and we feel like he could help us create a product that would make keyboards more accessible for our customers. 
 
 ### **Michael Reeves**
-
+![Michael Reeves](https://github.com/zaydgta/Somnium/blob/main/Images/Michael%20Reeves.jpg)
 > Michael Reeves is a content creator on YouTube. He creates content related to engineering and software. We feel like Michael Reeves would be a great fit for our board because of his multi-varied expertise in creating software and engineering feats that complement each other in achieving their specific goals. He is good at coding and creating products, so he could help us design and create new products that help us with our business plans. 
 
 ### **Marc Andreessen**

@@ -1,8 +1,11 @@
 A) Company Name
 Somnium.
 
+
+
 B) Long-Term Vision Statement (Make this into paragraphs)
 The goal of our company, Somnium, is to sell video game products that are accessible to those who can't use controllers, keyboards, and mice. Our company wants to make custom-made accessories that will provide accessibility to help people who can't use those products. The way we got our idea is from our group's similar interest in video games and wanting to help people. The purpose of our company is to sell the best accessibility products for people who love video games and our mission is to have an impact on the gaming community to provide easier access for the use of gaming products. 
+
 
 
 The key questions that will guide us are: 

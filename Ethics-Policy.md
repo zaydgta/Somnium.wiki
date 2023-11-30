@@ -19,5 +19,5 @@ There are 3 people we would to add to the board due to their varied expertise. T
 > Michael Reeves is a content creator on YouTube. He creates content related to engineering and software. We feel like Michael Reeves would be a great fit for our board because of his multi-varied expertise in creating software and engineering feats that complement each other in achieving their specific goals. He is good at coding and creating products, so he could help us design and create new products that help us with our business plans. 
 
 ### **Marc Andreessen**
-
+![Marc Andreessen](https://github.com/zaydgta/Somnium/blob/main/Images/Marc_Andreessen.jpg)
 > Marc Andreessen is a software engineer and an American investor/businessman. He is the co-founder of Mosaic, which was the first web browser with a graphical UI that was used widely. He also co-founded the Silicon Valley venture capital firm, Andreessen Horowitz. We think Marc Andreessen would be a great member of our board because he was one of the original inventors who utilized the World Wide Web efficiently and he is also a successful founder and investor. He could provide us with priceless advice on our technology, and our business plans. 

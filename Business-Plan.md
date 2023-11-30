@@ -44,7 +44,7 @@ Agamjot is a freshman at California State University East Bay and is majoring in
 
 Strategy
 ---
-### Understand the needs of our main customers to improve our relationships.
+### Understand the needs of our main customers to improve our relationships
 1. Interview 50 gamers to see what they need in a gaming controller
 2. Create an improvement plan that has all the managers agree upon
 3. Check with the 50 gamers again to see if they are satisfied with the plan

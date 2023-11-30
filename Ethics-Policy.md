@@ -1,11 +1,11 @@
 Core Items
 ---
-Manufacturing engineering feats for controllers with fairness and without bias towards each customer’s disability.
-Accounting for the many unique and different handicaps that each customer has and maintaining their specific blueprints for their accessories. 
-Maintaining a proper relationship with the many faces of the gaming industry to make our products usable and viable on all gaming platforms.
-Pruning anti-disability remarks and tactics and ensuring the ability to fully use our products without the extra cost or tedious work.
-Developing new strategies to keep product engineering costs stable and not employ anti-consumerism tactics.
-Building relationships between the employees, the customers, the gamers, and the overall community.
+1. Manufacturing engineering feats for controllers with fairness and without bias towards each customer’s disability.
+2. Accounting for the many unique and different handicaps that each customer has and maintaining their specific blueprints for their accessories. 
+3. Maintaining a proper relationship with the many faces of the gaming industry to make our products usable and viable on all gaming platforms.
+4. Pruning anti-disability remarks and tactics and ensuring the ability to fully use our products without the extra cost or tedious work.
+5. Developing new strategies to keep product engineering costs stable and not employ anti-consumerism tactics.
+6. Building relationships between the employees, the customers, the gamers, and the overall community.
 
 Board
 ---

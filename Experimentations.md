@@ -1,7 +1,7 @@
 Experimentations
 ---
 There are 3 experiments that we will be performing to measure our success:
-### Understand the needs of our main customers (handicapped gamers) to improve our relationships.
+### Understand the needs of our main customers (handicapped gamers) to improve our relationships
 
 **Experiment:**
 

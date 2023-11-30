@@ -1,9 +1,14 @@
 A) Core Values
 The core values of Somnium can be summarized by the acronym D. R. E. A. M.
+
 D. Diversity
+
 R. Responsibility
+
 E. Embrace Change
+
 A. Adventurous
+
 M. Meticulous
 
 Somnium prides itself on inclusivity and the diverse backgrounds of its many employees and staff members. We also are focusing our efforts on the disabled, handicapped, and neuro minorities. Somnium is responsible for bringing to our users the best comfort at the lowest price possible in order to satisfy their needs. Somnium is a pioneer in embracing the changes of the ever-shifting industry. We strive to adapt and overcome modern challenges and incorporate trends so long as they do not compromise our core values. Somnium is adventurous in terms of experimentation to find the right fit for the right person, making sure each customer’s product is perfect for them. Somnium is meticulous in assuring our products are simple and easy to use for each customer with rigorous product testing and peer reviewing.

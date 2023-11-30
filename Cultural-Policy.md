@@ -17,9 +17,16 @@ B) Motivation
 Our team loves playing video games and exploring video game products. Our team is always having discussions about the latest gaming products. For example, new headsets, keyboards, mice, controllers, and more and how they are compared to previous models and other brands. This is the bedrock foundation of our product and business plan. No matter how different, Somnium prides itself on bridging the ableist gaming gap for disabled people worldwide. We believe it is important for our core values of inclusivity and hard work to make for a positive and resilient workplace. We are afraid of not being able to deliver for our customers and provide them with the best gaming experience.
 
 C) Summary
-Accessibility
-Ingenuity
-Creativity
-Quality Assurance
-Empowerment
-Entertainment
+
+1. Accessibility
+
+2. Ingenuity
+
+3. Creativity
+
+4. Quality Assurance
+
+5. Empowerment
+
+6. Entertainment
+

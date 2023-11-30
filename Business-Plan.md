@@ -23,7 +23,7 @@ We will hold eSport tournaments with our controllers, which will provide a leagu
 Teams
 ---
 ### Zayd Ali (CEO)
-
+![](https://github.com/zaydgta/Somnium/blob/main/Images/Zayd%20Ali.jpg)
 Zayd is a transfer student at California State University East Bay for Computer Science. He transferred from Chabot College. He serves as the CEO and founder of Somnium. He has expertise in C++ and Data Structures alongside having managerial and team-leading skills to manage the company. 
 
 ### Michael Kvashin (COO)

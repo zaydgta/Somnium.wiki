@@ -11,7 +11,7 @@ Board
 ---
 There are 3 people we would to add to the board due to their varied expertise. They are the following:
 ### **Taeha Types**
-
+![](https://github.com/zaydgta/Somnium/blob/main/Images/Taeha%20Types.jpg)
 > Taeha Types is a content creator on YouTube. His channel is about custom mechanical keyboards. He is a very well-known creator in the custom keyboard community and has made keyboards for many other creators and professional gamers such as Tfue. Tfue is one of the most well-known professional gamers and his keyboard is fully custom-made by Taeha Types. We think Taeha Types would be a great fit for our board because he has a lot of experience in product making and we feel like he could help us create a product that would make keyboards more accessible for our customers. 
 
 ### **Michael Reeves**
